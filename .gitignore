@@ -1,5 +1,9 @@
 server/node_modules
 client/node_modules
+# Environment files
+.env
+client/.env
+server/.env
 
 # Logs
 logs
